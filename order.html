@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Place an order · Zee Signature Bakes</title>
+<meta name="description" content="Cakes, premium shawarma, meat pie, donuts, chin chin, puff-puff and more from Zee Signature Bakes, Sapele.">
+<meta name="theme-color" content="#ff7a1a">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥐</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Poppins:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="site.js" defer></script>
+<script src="motion.js" defer></script>
+<script src="chat.js" defer></script>
+<script src="account.js" defer></script>
+</head>
+<body data-page="order">
+<script src="loader.js"></script>
+<div id="hdr"></div>
+<main id="main">
+<header class="phero" data-sprinkles><div class="wrap">
+  <p class="crumbs"><a href="index.html">Home</a> / Order</p>
+  <p class="eyebrow">🛒 Ready when you are</p>
+  <h1 data-split>Place your order</h1>
+  <p>Review your list, tell us when you need it and add up to 3 photos of what you have in mind.</p>
+</div></header>
+
+<section>
+  <div class="wrap ord">
+    <aside class="panel sticky rv">
+      <h2>Your order</h2>
+      <p>Items you added from the menu appear here.</p>
+      <div id="cart-list"></div>
+      <p style="margin-top:14px"><a class="btn ghost sm" href="menu.html">+ Add more treats</a></p>
+    </aside>
+
+    <form class="panel rv" data-form="order" style="--d:100ms" novalidate>
+      <h2>Your details</h2>
+      <p>We will confirm your price and delivery or pickup time on WhatsApp.</p>
+      <div class="f2">
+        <div class="f"><label for="name">Full name *</label><input id="name" name="name" autocomplete="name" required></div>
+        <div class="f"><label for="phone">Phone / WhatsApp *</label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+      </div>
+      <div class="f"><label for="email">Email (optional)</label><input id="email" name="email" type="email" autocomplete="email"></div>
+      <div class="f"><span class="lbl">How would you like it? *</span>
+        <div class="seg"><label><input type="radio" name="type" value="Pickup" checked><span>🏪 Pickup</span></label><label><input type="radio" name="type" value="Delivery"><span>🛵 Delivery</span></label></div></div>
+      <div class="f" data-addr hidden><label for="address">Delivery address *</label><textarea id="address" name="address" style="min-height:80px" autocomplete="street-address"></textarea></div>
+      <div class="f2">
+        <div class="f"><label for="date">Date needed</label><input id="date" name="date" type="date"></div>
+        <div class="f"><label for="time">Time</label><input id="time" name="time" type="time"></div>
+      </div>
+      <div class="f"><label for="notes">Notes or custom cake details</label><textarea id="notes" name="notes" placeholder="Flavour, size, colours, message on the cake, allergies…"></textarea></div>
+      <div class="f up" data-uploader data-max="3"><span class="lbl">Inspiration photos (up to 3)</span>
+        <label class="drop"><input type="file" accept="image/*" multiple hidden><span class="cam" aria-hidden="true">📸</span><span>Tap to upload or drag photos here</span><small>JPG or PNG · max 3 photos</small></label>
+        <div class="thumbs"></div><p class="hint"></p></div>
+      <div class="actions">
+        <button class="btn" type="submit">Send my order</button>
+        <button class="btn ghost" type="button" data-wa>💬 Order on WhatsApp</button>
+      </div>
+      <p class="fstatus" role="status" aria-live="polite"></p>
+      <p class="note">Photos are attached when sending by form. When ordering via WhatsApp, attach them in the chat after it opens.</p>
+    </form>
+  </div>
+</section>
+</main>
+<div id="ftr"></div>
+</body>
+</html>
