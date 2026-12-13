@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact the baker · Zee Signature Bakes</title>
+<meta name="description" content="Call, WhatsApp or message the baker. Share up to 3 photos of the cake or snack table you want.">
+<meta name="theme-color" content="#ff7a1a">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥐</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Poppins:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="site.js" defer></script>
+<script src="motion.js" defer></script>
+<script src="chat.js" defer></script>
+<script src="account.js" defer></script>
+</head>
+<body data-page="contact">
+<script src="loader.js"></script>
+<div id="hdr"></div>
+<main id="main">
+<header class="phero" data-sprinkles><div class="wrap">
+  <p class="crumbs"><a href="index.html">Home</a> / Contact</p>
+  <p class="eyebrow">💌 Say hello</p>
+  <h1 data-split>Contact the baker</h1>
+  <p>Questions, special requests or party plans? Send a message and add up to 3 photos so she can see your idea.</p>
+</div></header>
+
+<section>
+  <div class="wrap ord">
+    <aside class="panel rv">
+      <h2>Find us</h2>
+      <p>We would love to hear from you.</p>
+      <div class="ci"><span class="em">📍</span><div><b>Visit</b><span data-site="address"></span></div></div>
+      <div class="ci"><span class="em">📞</span><div><b>Call</b><a id="c-phone" href="tel:">Call us</a></div></div>
+      <div class="ci"><span class="em">💬</span><div><b>WhatsApp</b><a id="c-wa" href="#" target="_blank" rel="noopener">Chat with the baker</a></div></div>
+      <div class="ci"><span class="em">🎵</span><div><b>TikTok</b><a id="c-mail" href="#" target="_blank" rel="noopener">Zee Signature Bakes</a></div></div>
+      <div class="ci"><span class="em">🕖</span><div><b>Opening hours</b><span>Mon – Sat · 7am – 8pm<br>Sunday · 10am – 6pm</span><span class="openchip" data-open style="margin-top:6px"></span></div></div>
+      <div class="map"><div><p style="font-size:2rem">🗺️</p><p>Add your shop’s Google Maps link or embed here.</p></div></div>
+    </aside>
+
+    <form class="panel rv" data-form="contact" style="--d:100ms" novalidate>
+      <h2>Send a message</h2>
+      <p>We usually reply within the hour during opening times.</p>
+      <div class="f2">
+        <div class="f"><label for="cname">Your name *</label><input id="cname" name="name" autocomplete="name" required></div>
+        <div class="f"><label for="cphone">Phone / WhatsApp</label><input id="cphone" name="phone" type="tel" autocomplete="tel" inputmode="tel"></div>
+      </div>
+      <div class="f"><label for="cemail">Email</label><input id="cemail" name="email" type="email" autocomplete="email"></div>
+      <div class="f"><label for="cmsg">Your message *</label><textarea id="cmsg" name="message" required placeholder="Tell us what you’re planning…"></textarea></div>
+      <div class="f up" data-uploader data-max="3"><span class="lbl">Photos (up to 3)</span>
+        <label class="drop"><input type="file" accept="image/*" multiple hidden><span class="cam" aria-hidden="true">📸</span><span>Tap to upload or drag photos here</span><small>JPG or PNG · max 3 photos</small></label>
+        <div class="thumbs"></div><p class="hint"></p></div>
+      <div class="actions">
+        <button class="btn" type="submit">Send message</button>
+        <button class="btn ghost" type="button" data-wa>💬 Message on WhatsApp</button>
+      </div>
+      <p class="fstatus" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+<div id="ftr"></div>
+<script>
+/* fill contact links from the settings in site.js (runs after site.js loads) */
+addEventListener('load',function(){
+  var s=document.querySelector('[data-site="address"]');
+  var f=document.querySelector('.ftr a[href^="tel:"]'),m=document.querySelector('.ftr a[href*="tiktok"][target]'),w=document.querySelector('.wa');
+  if(f){var p=document.getElementById('c-phone');p.href=f.href;p.textContent=f.textContent}
+  if(m){var e=document.getElementById('c-mail');e.href=m.href}
+  if(w){document.getElementById('c-wa').href=w.href}
+});
+</script>
+</body>
+</html>

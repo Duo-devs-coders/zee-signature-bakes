@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Log in or sign up · Zee Signature Bakes</title>
+<meta name="description" content="Log in or create your Zee Signature Bakes account to save your details, see your orders and check out faster.">
+<meta name="theme-color" content="#ff7a1a">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥐</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Poppins:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="site.js" defer></script>
+<script src="motion.js" defer></script>
+<script src="chat.js" defer></script>
+<script src="account.js" defer></script>
+</head>
+<body data-page="account">
+<script src="loader.js"></script>
+<div id="hdr"></div>
+<main id="main">
+<section class="auth" id="acct">
+  <div class="wrap authg">
+    <div class="auth-vis" aria-hidden="false">
+      <div class="stack" data-tilt>
+        <figure class="sc s1"><img src="images/cinnamon-rolls.jpg" alt="" width="640" height="480"><figcaption>Cinnamon Rolls</figcaption></figure>
+        <figure class="sc s2"><img src="images/milky-caramel-donut.jpg" alt="" width="640" height="480"><figcaption>Milky Caramel Donut</figcaption></figure>
+        <figure class="sc s3"><img src="images/vanilla-cake.jpg" alt="" width="640" height="480"><figcaption>Vanilla Cake</figcaption></figure>
+      </div>
+      <h2 class="shim-t">Taste the difference</h2>
+      <p>Your treats, your details, your orders. All in one sweet place.</p>
+      <ul class="perks">
+        <li><span>⚡</span> Faster checkout. We remember your details.</li>
+        <li><span>🧾</span> See all your past orders and reorder in a tap.</li>
+        <li><span>🎁</span> A welcome gift on your first order.</li>
+        <li><span>♥</span> Save your favourite treats.</li>
+      </ul>
+      <div class="avs" role="img" aria-label="Our happy customers"><span>🧁</span><span>🍩</span><span>🎂</span><span>🥧</span><span>🌯</span><em>Join our sweet circle</em></div>
+    </div>
+
+    <div class="auth-card glow" data-tilt>
+      <div class="okv" aria-live="polite"><svg viewBox="0 0 52 52" aria-hidden="true"><circle class="chk-c" cx="26" cy="26" r="23" pathLength="1"/><path class="chk-p" d="M15 27l8 8 15-17" pathLength="1"/></svg><h3>You’re in!</h3><p></p></div>
+
+      <div data-view="auth">
+        <h1 data-title>Welcome back</h1>
+        <p class="auth-sub" data-sub>Log in to see your orders and check out faster.</p>
+        <div class="tabs2" role="tablist"><span class="tab-ind" aria-hidden="true"></span>
+          <button type="button" role="tab" class="on" aria-selected="true" data-tab="login">Log in</button>
+          <button type="button" role="tab" aria-selected="false" data-tab="signup">Sign up</button></div>
+
+        <form id="fLogin" novalidate>
+          <div class="fld"><label for="lid">Phone number or email</label><input id="lid" name="id" autocomplete="username" inputmode="email" placeholder="08012345678"><small class="err" data-err="id"></small></div>
+          <div class="fld"><label for="lpw">Password</label><div class="pwr"><input id="lpw" name="password" type="password" autocomplete="current-password"><button type="button" class="eye" aria-label="Show password"><svg class="e1" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><svg class="e2" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 6.1A9.8 9.8 0 0112 6c6.4 0 10 6 10 6a17 17 0 01-3.2 3.9M6.6 7.6C3.9 9.3 2 12 2 12s3.6 7 10 7c1.7 0 3.2-.4 4.5-1M9.9 9.9a3 3 0 004.2 4.2"/></svg></button></div><small class="err" data-err="password"></small></div>
+          <div class="row-b"><label class="ck"><input type="checkbox" name="remember" checked><span class="box" aria-hidden="true"></span> Remember me</label><button type="button" class="lnk sm" data-forgot>Forgot password?</button></div>
+          <div class="forgot" hidden>Passwords are saved only on your own device, so we can’t email a reset. Message the baker on WhatsApp and she will help you. <button type="button" class="act" data-forgot-wa>🟢 Message the baker</button></div>
+          <button class="btn full" type="submit">Log in</button>
+          <p class="swap">New here? <button type="button" class="lnk sm" data-goto="signup">Create an account</button></p>
+        </form>
+
+        <form id="fSignup" novalidate hidden>
+          <div class="fld"><label for="sn">Full name</label><input id="sn" name="name" autocomplete="name"><small class="err" data-err="name"></small></div>
+          <div class="fld"><label for="sp">Phone number</label><input id="sp" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="08012345678"><small class="err" data-err="phone"></small></div>
+          <div class="fld"><label for="se">Email <em>(optional)</em></label><input id="se" name="email" type="email" autocomplete="email"><small class="err" data-err="email"></small></div>
+          <div class="fld"><label for="spw">Password</label><div class="pwr"><input id="spw" name="password" type="password" autocomplete="new-password"><button type="button" class="eye" aria-label="Show password"><svg class="e1" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><svg class="e2" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 6.1A9.8 9.8 0 0112 6c6.4 0 10 6 10 6a17 17 0 01-3.2 3.9M6.6 7.6C3.9 9.3 2 12 2 12s3.6 7 10 7c1.7 0 3.2-.4 4.5-1M9.9 9.9a3 3 0 004.2 4.2"/></svg></button></div>
+            <div class="meter" id="pwMeter" data-s="0"><i></i><i></i><i></i><i></i><span></span></div><small class="err" data-err="password"></small></div>
+          <label class="ck"><input type="checkbox" name="terms"><span class="box" aria-hidden="true"></span> I agree to be contacted about my orders</label><small class="err" data-err="terms"></small>
+          <button class="btn full" type="submit">Create account</button>
+          <p class="swap">Already have an account? <button type="button" class="lnk sm" data-goto="login">Log in</button></p>
+        </form>
+        <p class="note">Your account is saved on this device only.</p>
+      </div>
+
+      <div data-view="profile" hidden></div>
+    </div>
+  </div>
+</section>
+</main>
+<div id="ftr"></div>
+</body>
+</html>
