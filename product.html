@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Product · Zee Signature Bakes</title>
+<meta name="description" content="See ingredients, choose what you don't want, and add it to your order.">
+<meta name="theme-color" content="#ff7a1a">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥐</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Poppins:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="site.js" defer></script>
+<script src="motion.js" defer></script>
+<script src="chat.js" defer></script>
+<script src="account.js" defer></script>
+</head>
+<body data-page="product">
+<script src="loader.js"></script>
+<div id="hdr"></div>
+<main id="main">
+<section style="padding-top:36px">
+  <div class="wrap" id="product"></div>
+</section>
+<section class="tint">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Keep browsing</p><h2>You may also like</h2></div>
+    <div class="grid" id="related"></div>
+  </div>
+</section>
+<section hidden>
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Your trail</p><h2>Recently viewed</h2></div>
+    <div class="grid" data-recent></div>
+  </div>
+</section>
+</main>
+<div id="ftr"></div>
+</body>
+</html>

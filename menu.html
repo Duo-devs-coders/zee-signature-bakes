@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Full menu · Zee Signature Bakes</title>
+<meta name="description" content="Cakes, premium shawarma, meat pie, donuts, chin chin, puff-puff and more from Zee Signature Bakes, Sapele.">
+<meta name="theme-color" content="#ff7a1a">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥐</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Poppins:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="site.js" defer></script>
+<script src="motion.js" defer></script>
+<script src="chat.js" defer></script>
+<script src="account.js" defer></script>
+</head>
+<body data-page="menu">
+<script src="loader.js"></script>
+<div id="hdr"></div>
+<main id="main">
+<header class="phero" data-sprinkles><div class="wrap">
+  <p class="crumbs"><a href="index.html">Home</a> / Menu</p>
+  <p class="eyebrow">Everything we bake</p>
+  <h1 data-split>The full menu</h1>
+  <p>Filter by craving, search for your favourite and tap “Add” to build your order. Prices are sample prices.</p>
+</div></header>
+
+<section>
+  <div class="wrap">
+    <div class="tools">
+      <div class="tabs" role="group" aria-label="Filter menu">
+        <button class="tab on" data-f="all">All</button>
+        <button class="tab" data-f="breads">🧇 Bakes</button>
+        <button class="tab" data-f="cakes">🎂 Cakes</button>
+        <button class="tab" data-f="donuts">🍩 Donuts</button>
+        <button class="tab" data-f="snacks">🌯 Pastries</button>
+        <button class="tab" data-f="saved">♥ Saved</button>
+      </div>
+      <div class="tl"><input type="search" id="q" placeholder="Search: donut, pie, shawarma…" aria-label="Search the menu">
+      <select id="sort" aria-label="Sort the menu"><option value="featured">Sort: Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="az">Name: A to Z</option></select></div>
+    </div>
+    <div class="grid" id="menu-grid"></div>
+    <p id="empty" hidden>No treats match your search. Try another word — or <a href="contact.html" style="color:var(--od);font-weight:600">ask the baker</a>.</p>
+    <div class="more"><a class="btn" href="order.html">Go to my order →</a></div>
+  </div>
+</section>
+</main>
+<div id="ftr"></div>
+</body>
+</html>
