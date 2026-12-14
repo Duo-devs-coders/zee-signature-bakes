@@ -1,5 +1,5 @@
 /* Offline support: pages, styles and photos are saved the first time they load. Bump V when you update the site. */
-const V = 'zee-v8';
+const V = 'zee-v9';
 const CORE = ['index.html', 'menu.html', 'style.css', 'site.js', 'extras.js', 'motion.js', 'chat.js', 'account.js', 'loader.js', 'manifest.json'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
